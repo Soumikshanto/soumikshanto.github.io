@@ -1,61 +1,52 @@
 /*
- * WEBSITE CONTENT — EDIT THIS FILE FOR FUTURE PUBLICATIONS, UPDATES AND AWARDS.
- * Keep unpublished research, personal phone numbers and private details OUT of this public file.
- * Newest entries should go first. Save the file and push it to GitHub; no build tools required.
- */
-window.PORTFOLIO_CONTENT = {
+  Edit this one file to add a paper or an update.
+  Keep only published / publicly presented research here. Do not disclose private or ongoing work.
+  Newest entries first. See README.md for examples.
+*/
+window.SITE_CONTENT = {
   publications: [
     {
-      year: "2025",
-      type: "Journal article",
-      category: "paper",
-      featured: true,
-      title: "Enhancing B-mode-based breast cancer diagnosis via cross-attention fusion of H-scan and Nakagami imaging with multi-CAM-QUS-driven XAI",
-      authors: "S. S. Mondol and M. K. Hasan",
-      venue: "Physics in Medicine & Biology · Vol. 70, No. 17, Article 175011",
-      summary: "A published multimodal approach combining B-mode ultrasound with RF-derived H-scan and Nakagami imaging, with cross-attention fusion and explainable AI for breast-lesion classification.",
+      year: '2026', type: 'Conference paper',
+      title: 'Constrained 2D ADMM for Robust Attenuation Estimation in Pulse-Echo Quantitative Ultrasound',
+      authors: 'S. S. Mondol, A. K. Z. Tehrani, and H. Rivaz',
+      venue: '2026 IEEE International Ultrasonics Symposium (IUS)',
       links: [
-        { label: "Read paper", url: "https://doi.org/10.1088/1361-6560/adf9b5" },
-        { label: "PubMed", url: "https://pubmed.ncbi.nlm.nih.gov/40780251/" },
-        { label: "Code", url: "https://github.com/Soumikshanto/Enhancing-B-mode-based-breast-cancer-diagnosis-via-cross-attention-fusion-of-H-scan-and-Nakagami" }
+        {label:'IEEE Xplore', url:'https://ieeexplore.ieee.org/abstract/document/11774008'},
+        {label:'DOI', url:'https://doi.org/10.1109/IUS62466.2026.11774008'},
+        {label:'PDF', url:'https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11774008'}
       ]
     },
     {
-      year: "2026",
-      type: "Conference presentation · Poster",
-      category: "presentation",
-      featured: false,
-      title: "Constrained 2D ADMM for Robust Attenuation Estimation in Pulse-Echo Quantitative Ultrasound",
-      authors: "S. S. Mondol, A. K. Z. Tehrani and H. Rivaz",
-      venue: "IEEE International Ultrasonics Symposium (IUS) · QUASOS Challenge",
-      summary: "Publicly presented work on constrained optimization for attenuation estimation from pulse-echo ultrasound measurements.",
+      year: '2025', type: 'Journal article',
+      title: 'Enhancing B-mode-based breast cancer diagnosis via cross-attention fusion of H-scan and Nakagami imaging with multi-CAM-QUS-driven XAI',
+      authors: 'S. S. Mondol and M. K. Hasan',
+      venue: 'Physics in Medicine & Biology, 70(17), 175011',
       links: [
-        { label: "Conference record", url: "https://epapers2.org/ius2026/ESR/paper_details.php?paper_id=8383" }
+        {label:'Journal', url:'https://doi.org/10.1088/1361-6560/adf9b5'},
+        {label:'Code',url:'https://github.com/Soumikshanto/Enhancing-B-mode-based-breast-cancer-diagnosis-via-cross-attention-fusion-of-H-scan-and-Nakagami'}
       ]
     },
     {
-      year: "2022",
-      type: "Conference paper",
-      category: "paper",
-      featured: false,
-      title: "Fault Detection Using Machine Learning in the Southwest Part of Bangladesh Power System",
-      authors: "M. S. A. Rafi, M. T. Rahman, M. A. Rahman, S. S. Mondol, M. M. Islam and M. Ferdoushi",
-      venue: "25th International Conference on Computer and Information Technology (ICCIT)",
-      summary: "An earlier engineering research contribution applying machine learning to power-system fault detection.",
-      links: [
-        { label: "Read paper", url: "https://doi.org/10.1109/ICCIT57492.2022.10055224" }
-      ]
+      year: '2022', type: 'Conference paper',
+      title: 'Fault Detection Using Machine Learning in the Southwest Part of Bangladesh Power System',
+      authors: 'M. S. A. Rafi, M. T. Rahman, M. A. Rahman, S. S. Mondol, M. M. Islam, and M. Ferdoushi',
+      venue: '25th International Conference on Computer and Information Technology (ICCIT)',
+      links: [{label:'DOI',url:'https://doi.org/10.1109/ICCIT57492.2022.10055224'}]
     }
   ],
   updates: [
-    { date: "Oct 2026", title: "Presented at IEEE IUS 2026", detail: "QUASOS Challenge poster on quantitative ultrasound attenuation estimation." },
-    { date: "May 2026", title: "Began doctoral studies", detail: "Started the PhD program in Electrical and Computer Engineering at Concordia University." },
-    { date: "Aug 2025", title: "Journal article published", detail: "First-author research published in Physics in Medicine & Biology." }
+    {date:'Nov 12, 2026', text:'My paper from IEEE IUS 2026 became available on IEEE Xplore.', link:'https://doi.org/10.1109/IUS62466.2026.11774008'},
+    {date:'Oct 5, 2026', text:'Presented work on ultrasound attenuation estimation at IEEE IUS 2026.'},
+    {date:'Jun 15–19, 2026', text:'Attended the Deep Learning for Medical Imaging Summer School at ÉTS, Montréal.'},
+    {date:'Jun 5, 2026', text:'Received the first citation of my research work.'},
+    {date:'May 11, 2026', text:'Began my PhD in Electrical and Computer Engineering at Concordia University.'},
+    {date:'Nov 25, 2025', text:'Completed my research assistantship at the DSP Research Lab, BUET.'},
+    {date:'Aug 21, 2025', text:'My first journal article was published in Physics in Medicine & Biology.',link:'https://doi.org/10.1088/1361-6560/adf9b5'},
+    {date:'Aug 10, 2024', text:'Joined the DSP Research Lab at BUET as a research assistant.'},
+    {date:'Jul 2, 2024', text:'Graduated from BUET with a BSc in Electrical and Electronic Engineering.'},
+    {date:'Dec 2023', text:'Started an engineering internship at Grameenphone.'},
+    {date:'Dec 17, 2022', text:'Presented my first peer-reviewed conference work at IEEE ICCIT.'},
+    {date:'Apr 29, 2019', text:'My journey at BUET began.'}
   ],
-  awards: [
-    { title: "International Tuition Award of Excellence", detail: "Concordia University · Doctoral admission" },
-    { title: "Government Merit Scholarship", detail: "Bangladesh · 2019" },
-    { title: "6th Place · National Chemistry Olympiad", detail: "Bangladesh · 2018" },
-    { title: "Champion · Divisional Zoology Olympiad", detail: "Bangladesh · 2018" }
-  ]
+  visibleUpdateCount: 6
 };
