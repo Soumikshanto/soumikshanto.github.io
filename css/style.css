@@ -15,3 +15,11 @@
 /* Keep balanced spacing after removing the Notes tagline. */
 .updates #updatesList{margin-top:46px}
 @media(max-width:740px){.updates #updatesList{margin-top:32px}}
+
+/* A quiet, centered live visit counter in the footer. */
+.footer-inner{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:18px}
+.footer-inner>a:last-child{justify-self:end}
+.footer-counter{display:inline-flex;align-items:center;justify-content:center;min-height:20px}
+.footer-counter img{display:block;height:18px;width:auto;max-width:100%;filter:grayscale(1);opacity:.78}
+:root[data-theme=dark] .footer-counter img{filter:grayscale(1) brightness(1.45);opacity:.9}
+@media(max-width:740px){.footer-inner{grid-template-columns:minmax(0,1fr) auto;row-gap:16px}.footer-counter{grid-column:1/-1;grid-row:2;justify-self:center}}
