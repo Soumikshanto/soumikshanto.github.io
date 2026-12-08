@@ -20,8 +20,7 @@ window.SITE_CONTENT = {
       authors: 'S. S. Mondol and M. K. Hasan',
       venue: 'Physics in Medicine & Biology, 70(17), 175011',
       links: [
-        {label:'Journal', url:'https://doi.org/10.1088/1361-6560/adf9b5'},
-        {label:'Code',url:'https://github.com/Soumikshanto/Enhancing-B-mode-based-breast-cancer-diagnosis-via-cross-attention-fusion-of-H-scan-and-Nakagami'}
+        {label:'DOI', url:'https://doi.org/10.1088/1361-6560/adf9b5'}
       ]
     },
     {
