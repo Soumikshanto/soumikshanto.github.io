@@ -11,9 +11,7 @@ window.SITE_CONTENT = {
       authors: 'S. S. Mondol, A. K. Z. Tehrani, and H. Rivaz',
       venue: '2026 IEEE International Ultrasonics Symposium (IUS)',
       links: [
-        {label:'IEEE Xplore', url:'https://ieeexplore.ieee.org/abstract/document/11774008'},
-        {label:'DOI', url:'https://doi.org/10.1109/IUS62466.2026.11774008'},
-        {label:'PDF', url:'https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11774008'}
+        {label:'DOI', url:'https://doi.org/10.1109/IUS62466.2026.11774008'}
       ]
     },
     {
